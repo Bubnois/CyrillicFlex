@@ -1,5 +1,6 @@
 # CyrillicFlex - Magisk module
-<img width="1488" height="837" alt="p" src="https://github.com/user-attachments/assets/f5583c11-5d4e-4afb-9a6a-1891a6cfb995" />
+<img width="1488" height="837" alt="p" src="https://github.com/user-attachments/assets/dd8874ef-f27a-4859-b827-c43feae435cf" />
+
 
 Заменяет системный шрифт Google Sans Flex на AOSP-подобных системах или устройствах Google Pixel на **[KittyTune Flex](https://github.com/alan7383/KittyTuneFlex)** с поддержкой кириллицы - интерфейс более не использует неуместный Roboto.
 
