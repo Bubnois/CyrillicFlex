@@ -1,4 +1,4 @@
-# CyrillicFlex - Magisk module
+# Cyrillic Flex - Magisk module
 <img width="1488" height="837" alt="p" src="https://github.com/user-attachments/assets/dd8874ef-f27a-4859-b827-c43feae435cf" />
 
 
