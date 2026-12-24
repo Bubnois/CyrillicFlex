@@ -11,6 +11,10 @@
 - Сам находит нужный раздел при установке (`/product`, `/system_ext`, `/vendor` или `/system`).
 - Часы на экране блокировки (`GoogleSansFlexClock`) и файлы `GoogleSans-Regular/Italic` без изменений.
 
-Протестировано на Google Pixel - Android 17 QPR2. Должно работать на любой AOSP-подобной системе с Android 16 QPR1+
+### Требования:
+- Прошить в любой магискосодержащий продукт\KSU и т.д.
+- Протестировано на Google Pixel - Android 17 QPR2. Должно работать на любой AOSP-подобной системе с Android 16 QPR1+
+
+***
 
 **Автор KittyTune Flex:** [alan7383](https://github.com/alan7383) — кириллическое расширение Google Sans Flex 3.007, репозиторий [alan7383/KittyTuneFlex](https://github.com/alan7383/KittyTuneFlex)
